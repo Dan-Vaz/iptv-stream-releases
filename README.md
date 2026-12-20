@@ -1,139 +1,71 @@
-# 📺 IPTV Stream — App Android
+<p align="center"><img src="telas/banner.png" width="320" alt="Pererê Player"></p>
 
-Player IPTV para Android com Xtream Codes API.
+<h1 align="center">Pererê Player</h1>
 
----
+<p align="center"><b>Um player bonito e fácil para assistir à sua lista de TV, filmes e séries.</b><br>
+Para Android TV, TV Box, celular e tablet. Também existe <a href="https://github.com/Dan-Vaz/perere-pc-releases">para Windows</a>.</p>
 
-## 🚀 Como instalar do zero (passo a passo para iniciantes)
-
-### Passo 1 — Instale o Android Studio
-
-1. Acesse: **https://developer.android.com/studio**
-2. Clique em "Download Android Studio"
-3. Instale normalmente (Next → Next → Finish)
-4. Na primeira abertura, aceite os padrões e aguarde o download do SDK (~2 GB)
+<p align="center"><a href="https://github.com/Dan-Vaz/iptv-stream-releases/releases/latest/download/app-release.apk"><b>⬇ Baixar o app (APK)</b></a></p>
 
 ---
 
-### Passo 2 — Abra o projeto
+## ⚠️ Antes de baixar: ele é só um player
 
-1. Abra o Android Studio
-2. Na tela inicial, clique em **"Open"** (ou File → Open)
-3. Navegue até a pasta **`iptv-android`** (esta pasta)
-4. Clique em **OK**
+O Pererê Player **não traz nenhum canal, filme ou série**. Ele só toca o conteúdo de uma lista que **você contrata à parte**, com um provedor de sua escolha.
 
----
+- O provedor entrega **endereço do servidor, usuário e senha**. São esses dados que você digita no Pererê.
+- **Sem uma conta assim, o app abre, mas as telas de TV, filmes e séries ficam vazias.**
+- O Pererê funciona com listas no padrão **Xtream Codes**, o mais comum entre os provedores.
+- O Pererê **não vende, não indica e não hospeda conteúdo**. Escolher um provedor que tenha direito de distribuir o que oferece é responsabilidade de quem usa.
 
-### Passo 3 — Sincronize o Gradle
+Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 
-Ao abrir o projeto pela primeira vez, o Android Studio vai pedir para sincronizar:
+## Telas
 
-- Clique em **"Sync Now"** no aviso amarelo no topo
-- Aguarde ~2-5 minutos (baixa as dependências)
-- Quando aparecer **"BUILD SUCCESSFUL"** no rodapé, está pronto!
+<p align="center"><img src="telas/inicio.jpg" width="49%" alt="Tela inicial"> <img src="telas/canal.jpg" width="49%" alt="Canal ao vivo"></p>
+<p align="center"><img src="telas/filme.jpg" width="49%" alt="Ficha do filme"> <img src="telas/serie.jpg" width="49%" alt="Episódios da série"></p>
+<p align="center"><img src="telas/perfis.jpg" width="49%" alt="Perfis"> <img src="telas/entrada.jpg" width="49%" alt="Entrar com os dados da lista"></p>
+<p align="center"><img src="telas/celular.jpg" width="240" alt="No celular"></p>
 
-> 💡 Precisa de internet na primeira vez. Nas próximas, funciona offline.
+<sub>Telas feitas com uma lista de demonstração: os nomes e as imagens são inventados.</sub>
 
----
+## O que ele faz
 
-### Passo 4 — Execute no seu celular ou emulador
+- **TV ao vivo** com prévia do canal, troca pelo número, favoritos e guia de programação.
+- **Filmes e séries** com capa, sinopse e nota. Continua de onde você parou e passa sozinho para o próximo episódio.
+- **Continue assistindo**, **Minha lista** e busca em tudo de uma vez.
+- **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
+- **Controle parental** com senha para as categorias adultas.
+- **Temas de cores** e áudio e legenda à escolha.
+- **Feito para o controle remoto da TV**, e também funciona por toque no celular.
+- **Atualiza sozinho** quando sai uma versão nova.
 
-#### Opção A: No seu celular (recomendado)
+## Como instalar
 
-1. No celular, vá em **Configurações → Sobre o telefone**
-2. Toque **7 vezes** em "Número da versão" (ativa o modo desenvolvedor)
-3. Volte em **Configurações → Opções do desenvolvedor**
-4. Ative **"Depuração USB"**
-5. Conecte o cabo USB no computador
-6. Aceite a pergunta de autorização no celular
-7. No Android Studio, seu dispositivo aparece no topo (ex: "Pixel 6")
-8. Clique em **▶ Run** (ou Shift+F10)
+**Na TV ou TV Box (Android TV)**
+1. Instale o app **Downloader** pela loja da TV.
+2. Nas configurações da TV, permita que o Downloader instale apps (*fontes desconhecidas*).
+3. No Downloader, digite **is.gd/perereiptv**. O endereço leva sempre à versão mais nova.
+4. Instale e abra. Na primeira vez, digite os dados que o seu provedor enviou.
 
-#### Opção B: Emulador (sem celular)
+**No celular ou tablet**
+1. Toque em [**Baixar o app (APK)**](https://github.com/Dan-Vaz/iptv-stream-releases/releases/latest/download/app-release.apk).
+2. Se o celular pedir, permita a instalação de apps desta fonte.
+3. Instale e abra.
 
-1. No Android Studio, clique em **Device Manager** (ícone de celular no lado direito)
-2. Clique em **"Create Virtual Device"**
-3. Escolha **Pixel 6** → **Next**
-4. Escolha a versão **API 33** → Next → Finish
-5. Clique no ▶ para iniciar o emulador
-6. Depois clique em **▶ Run** no Android Studio
+Depois de instalado, o app avisa quando houver versão nova e se atualiza sem precisar desinstalar.
 
----
+## Perguntas comuns
 
-### Passo 5 — Use o app
+**Abri o app e não aparece nada.**
+O Pererê precisa dos dados de uma lista (servidor, usuário e senha) para mostrar alguma coisa. Veja acima: ele é só um player.
 
-1. Na tela de login, preencha:
-   - **Endereço**: `http://seuservidor.com:8080`
-   - **Usuário**: seu login IPTV
-   - **Senha**: sua senha IPTV
-2. Toque em **Entrar**
-3. Aguarde carregar os canais (~5 segundos)
-4. Toque em qualquer canal para assistir!
+**Vocês vendem lista ou indicam provedor?**
+Não. O Pererê é só o player.
 
----
-
-## ✅ Funcionalidades
-
-| Recurso | Status |
-|---|---|
-| Login com Xtream Codes | ✅ |
-| Categorias de canais | ✅ |
-| Grade de canais com logos | ✅ |
-| Player HLS (ExoPlayer) | ✅ |
-| Tela cheia (landscape) | ✅ |
-| Picture-in-Picture (PiP) | ✅ Android 8+ |
-| Favoritos | ✅ |
-| Busca de canais | ✅ |
-| Reconexão automática | ✅ |
+**Meus dados vão para algum lugar?**
+Não. O login fica guardado só no seu aparelho, e o app conversa direto com o servidor da sua lista.
 
 ---
 
-## 🔧 Estrutura do projeto
-
-```
-iptv-android/
-├── app/src/main/java/com/iptvstream/app/
-│   ├── api/
-│   │   └── XtreamApiService.kt    ← Chamadas HTTP ao servidor IPTV
-│   ├── model/
-│   │   └── XtreamModels.kt        ← Estrutura de dados (Channel, Category...)
-│   ├── ui/
-│   │   ├── LoginActivity.kt       ← Tela de login
-│   │   ├── MainActivity.kt        ← Lista de canais + categorias
-│   │   └── PlayerActivity.kt      ← Player de vídeo com PiP
-│   └── util/
-│       └── Prefs.kt               ← Salvar credenciais e favoritos
-└── app/src/main/res/
-    ├── layout/                    ← Telas (XML)
-    ├── values/                    ← Cores, textos, estilos
-    └── drawable/                  ← Ícones e formas
-```
-
----
-
-## ❓ Problemas comuns
-
-**"Sync failed" ao abrir:**
-- Verifique sua conexão com a internet
-- File → Invalidate Caches → Restart
-
-**App instala mas não carrega canais:**
-- Verifique se o endereço começa com `http://` ou `https://`
-- Teste o servidor no navegador: `http://servidor:porta/player_api.php?username=USER&password=PASS`
-
-**Tela preta no player:**
-- Alguns servidores bloqueiam conexões fora do app oficial
-- Tente outro canal ou verifique com seu fornecedor IPTV
-
-**"INSTALL_FAILED_VERSION_DOWNGRADE":**
-- Desinstale a versão anterior do app no celular
-
----
-
-## 📋 Requisitos mínimos
-
-- Android 5.0+ (API 21)
-- Android Studio Hedgehog 2023.1.1+
-- Java 17+ (incluído no Android Studio)
-- Conexão com internet para baixar dependências (primeira vez)
-
+<p align="center"><img src="telas/icone.png" width="64" alt=""><br><sub>Pererê Player · uso pessoal · todas as versões em <a href="https://github.com/Dan-Vaz/iptv-stream-releases/releases">Releases</a></sub></p>
