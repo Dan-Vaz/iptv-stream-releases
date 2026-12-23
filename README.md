@@ -23,15 +23,20 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 ## Telas
 
 <p align="center"><img src="telas/inicio.jpg" width="49%" alt="Tela inicial"> <img src="telas/canal.jpg" width="49%" alt="Canal ao vivo"></p>
-<p align="center"><img src="telas/filme.jpg" width="49%" alt="Ficha do filme"> <img src="telas/serie.jpg" width="49%" alt="Episódios da série"></p>
-<p align="center"><img src="telas/perfis.jpg" width="49%" alt="Perfis"> <img src="telas/entrada.jpg" width="49%" alt="Entrar com os dados da lista"></p>
+<p align="center"><img src="telas/guia.jpg" width="49%" alt="Guia de programação com um programa marcado"> <img src="telas/ja-passou.jpg" width="49%" alt="O que já passou no canal nas últimas 24 horas"></p>
+<p align="center"><img src="telas/reloginho.jpg" width="49%" alt="Aviso do reloginho antes de trocar de canal"> <img src="telas/filme.jpg" width="49%" alt="Ficha do filme"></p>
+<p align="center"><img src="telas/serie.jpg" width="49%" alt="Episódios da série"> <img src="telas/perfis.jpg" width="49%" alt="Perfis"></p>
+<p align="center"><img src="telas/entrada.jpg" width="49%" alt="Entrar com os dados da lista"></p>
 <p align="center"><img src="telas/celular.jpg" width="240" alt="No celular"></p>
 
 <sub>Telas feitas com uma lista de demonstração: os nomes e as imagens são inventados.</sub>
 
 ## O que ele faz
 
-- **TV ao vivo** com prévia do canal, troca pelo número, favoritos e guia de programação.
+- **TV ao vivo** com prévia do canal, troca pelo número e favoritos.
+- **Guia de programação** até 24 horas para a frente. Nos canais brasileiros mais conhecidos, os horários vêm de guias públicos, atualizados ao longo do dia.
+- **Já passou:** veja o que o canal exibiu nas últimas 24 horas e abra o filme ou a série no catálogo da sua lista, ou a gravação do provedor, se ele oferecer.
+- **Reloginho:** marque um programa que ainda vai passar e, na hora, o Pererê avisa e troca de canal sozinho.
 - **Filmes e séries** com capa, sinopse e nota. Continua de onde você parou e passa sozinho para o próximo episódio.
 - **Continue assistindo**, **Minha lista** e busca em tudo de uma vez.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
@@ -64,7 +69,13 @@ O Pererê precisa dos dados de uma lista (servidor, usuário e senha) para mostr
 Não. O Pererê é só o player.
 
 **Meus dados vão para algum lugar?**
-Não. O login fica guardado só no seu aparelho, e o app conversa direto com o servidor da sua lista.
+Não. O login fica guardado só no seu aparelho, e o app conversa direto com o servidor da sua lista. Ele também baixa guias de programação públicos e procura versões novas, sem enviar nada seu.
+
+**Dá para rever qualquer programa que já passou?**
+Nem todos. Filmes e séries abrem quando estão no catálogo da sua lista. Jornal, futebol e programas ao vivo só abrem se o seu provedor gravar o canal. O Pererê não grava nada no seu aparelho.
+
+**O reloginho funciona com o app fechado?**
+Não. O Pererê precisa estar aberto na hora do programa.
 
 ---
 
