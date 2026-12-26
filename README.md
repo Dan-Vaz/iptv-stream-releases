@@ -29,6 +29,8 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 <p align="center"><img src="telas/entrada.jpg" width="49%" alt="Entrar com os dados da lista"></p>
 <p align="center"><img src="telas/celular.jpg" width="240" alt="No celular"></p>
 
+<p align="center"><img src="telas/fantasias.jpg" width="70%" alt="O sapinho do Pererê fantasiado em treze datas comemorativas"></p>
+
 <sub>Telas feitas com uma lista de demonstração: os nomes e as imagens são inventados.</sub>
 
 ## O que ele faz
@@ -42,6 +44,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores** e áudio e legenda à escolha.
+- **Fantasias nas datas comemorativas:** no dia, o sapinho do logo aparece fantasiado e dá os parabéns. Tem Natal, Ano Novo, Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. Entra e sai sozinho, à meia-noite.
 - **Feito para o controle remoto da TV**, e também funciona por toque no celular.
 - **Atualiza sozinho** quando sai uma versão nova.
 
