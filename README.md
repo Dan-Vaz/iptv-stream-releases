@@ -44,7 +44,7 @@ Pense nele como um aparelho de DVD: o aparelho é este; os filmes você traz.
 - **Perfis** para a família, com **perfil infantil** que mostra só conteúdo de criança.
 - **Controle parental** com senha para as categorias adultas.
 - **Temas de cores** e áudio e legenda à escolha.
-- **Fantasias nas datas comemorativas:** no dia, o sapinho do logo aparece fantasiado e dá os parabéns. Tem Natal, Ano Novo, Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. Entra e sai sozinho, à meia-noite.
+- **Fantasias nas datas comemorativas:** o sapinho do logo aparece fantasiado e dá os parabéns no dia. Tem Carnaval, Páscoa, Dia das Mães, São João, Dia das Crianças, Halloween e outras. O Natal vai de 22 a 27 de dezembro, e o Ano Novo segue até 5 de janeiro. Entra e sai sozinho.
 - **Feito para o controle remoto da TV**, e também funciona por toque no celular.
 - **Atualiza sozinho** quando sai uma versão nova.
 
