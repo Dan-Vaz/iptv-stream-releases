@@ -7,6 +7,8 @@ Para Android TV, TV Box, celular e tablet. Também existe <a href="https://githu
 
 <p align="center"><a href="https://github.com/Dan-Vaz/iptv-stream-releases/releases/latest/download/app-release.apk"><b>⬇ Baixar o app (APK)</b></a></p>
 
+<p align="center">📅 Projeto iniciado em <b>24 de junho de 2026</b></p>
+
 ---
 
 ## ⚠️ Antes de baixar: ele é só um player
